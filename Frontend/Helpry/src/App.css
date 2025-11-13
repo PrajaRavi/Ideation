@@ -1,0 +1,327 @@
+@import "tailwindcss";
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  width: 100%;
+  height: 100%;
+  background-color: white;
+  /* background: url('../src/assets/Images/bg.jpg'); */
+  color:#668922;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.Polymorphism{
+  background-color: transparent;
+  padding: 7px 10px;
+  backdrop-filter: blur(20px);
+  /* box-shadow: 0 10px 10px 0.06 white; */
+  box-shadow: 0 0 10px 0.006px #668922;
+
+  border-radius: 10px;
+}
+.Polymorphism1{
+  background-color: transparent;
+  backdrop-filter: blur(20px);
+  /* box-shadow: 0 10px 10px 0.06 white; */
+  box-shadow: 0 0 10px 0.006px #668922;
+
+  border-radius: 15px;
+}
+#ravi {
+  padding: 0px 20px;
+  color: #668922;
+  text-shadow: 5px 5px 4px black;
+  border-radius: 12px;
+  transition: all 0.4s ease-in-out;
+  box-shadow: 0 0 10px 0.003px white;
+  animation: animate linear 5s infinite;
+  position: relative;
+  transition-duration: 3ms;
+}
+
+@keyframes animate {
+  25% {
+    box-shadow: 0 0 10px 0.006px black;
+    /* letter-spacing: 5px; */
+  }
+  50% {
+    box-shadow: 0 0 10px 0.006px #668922;
+
+    /* text-shadow: 10px 10px 0px black; */
+    /* letter-spacing: 1px; */
+  }
+  75% {
+    box-shadow: 0 0 10px 0.006px #668922;
+    }
+  100% {
+    box-shadow: 0 0 10px 0.006px black;
+   }
+}
+#Explore {
+  background: transparent;
+  border: 1px solid #668922;
+  /* border: 1px solid #acd2fd; */
+  font-size: 1.2rem;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #668922;
+  margin-top: 10px;
+  width: 300px;
+  min-width: 150px;
+  transition: all 0.4s ease-in-out;
+}
+#Explore:hover {
+  box-shadow: 0 0 10px 0.003px #668922;
+}
+.right_arrow {
+  margin-left: 10px;
+  animation: rightarrow linear 5s infinite;
+  transition: all 0.4s ease-in-out;
+}
+@keyframes rightarrow {
+  25% {
+    transform: translateX(20px);
+  }
+  50% {
+    transform: translateX(-10px);
+  }
+  75% {
+    transform: translateX(-10px);
+  }
+  75% {
+    transform: translateX(20px);
+  }
+}
+.help {
+  max-width: 1300px;
+  
+  /* height: 80vh; */
+  padding: 10px 0px;
+
+  margin: 20px auto;
+  background-color: rgba(red, green, blue, 0.22);
+  backdrop-filter: blur(10px);
+  z-index: 20;
+  box-shadow: 0 0 10px 0.006px white;
+  border-radius: 23px;
+}
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.help-intro {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.help-intro h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.help-intro p {
+  color: #668922;
+}
+
+/* ---------- Help Categories ---------- */
+.help-categories {
+  display: grid;
+  /* grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); */
+  grid-template-columns: repeat(2,auto);
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.category-card {
+  /* background: #fff; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: rgba(red, green, blue, 0.52);
+  z-index: 20;
+  /* min-width: 300px; */
+  animation:categorycard 5s linear infinite;
+    box-shadow: 0 0 10px 0.006px white;
+
+  backdrop-filter: blur(10px);
+  
+  padding: 1.5rem;
+  border-radius: 10px;
+  /* box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05); */
+  transition: transform 0.2s ease;
+}
+@keyframes categorycard{
+  25%{
+    box-shadow: 0 0 10px 0.006px white;
+
+  }
+  50%{
+    box-shadow: 0 0 20px 0.006px #668922;
+
+  }
+  75%{
+    box-shadow: 0 0 10px 0.001px white;
+
+  }
+  100%{
+    box-shadow: 0 0 20px 0.006px #668922;
+
+  }
+}
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-card h3 {
+  margin-bottom: 0.8rem;
+  color: #668922;
+}
+
+/* ---------- FAQ ---------- */
+@media (min-width:0px) and (max-width:480px) {
+  .help-categories {
+  display: grid;
+  /* grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); */
+  grid-template-columns: repeat(1,auto);
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+}
+@media (min-width:480px)  {
+  .help-categories {
+  display: grid;
+  /* grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); */
+  grid-template-columns: repeat(2,auto);
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+}
+#para{
+  /* font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.faq {
+  /* background: #fff; */
+  background-color: rgba(red, green, blue, 0.22);
+  backdrop-filter: blur(10px);
+  z-index: 20;
+  /* box-shadow: 0 0 10px 0.006px white; */
+
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border: 1px solid #668922;
+  cursor: pointer;
+  width: 80%;
+
+  margin: 20px auto;
+  transition: all 0.2s ease;
+}
+
+.faq:hover {
+  /* background: #f0f7ff; */
+  /* box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); */
+  box-shadow: 0 0 10px 0.006px #668922;
+}
+
+.faq h4 {
+  position: relative;
+  padding-right: 20px;
+}
+
+.faq p {
+  margin-top: 0.5rem;
+  color: #668922;
+  display: none;
+}
+
+.faq.active p {
+  display: block;
+}
+
+.faq-section h2 {
+  margin-bottom: 1rem;
+  color: #668922;
+}
+
+.faq-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin: 0.5rem 0 0.2rem;
+  font-weight: 500;
+}
+
+.faq-section input,
+.faq-section textarea {
+  background-color: transparent;
+  backdrop-filter: blur(10px);
+
+  padding: 0.8rem;
+  border: 1px solid #668922;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #668922;
+  box-shadow: 0 0 10px 0.006px #668922;
+  color: #668922;
+}
+
+.faq-section button {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  background: #668922;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #486018;
+}
+
+#signup input,select,button{
+  padding:7px 10px;
+}
+#mai{
+  /* border: 3px solid red; */
+  padding:3px 10px;
+}
+#admin-card h4{
+  margin: 5px 5px;
+  padding: 5px;
+  /* border: 4px solid red; */
+
+}
+.contact-card{
+  padding:10px;
+}
+.profile-card{
+  padding:20px;
+
+}
+.not-vari{
+  padding:2px 5px;
+}
